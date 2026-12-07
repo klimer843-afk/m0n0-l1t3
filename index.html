@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>m0n0;l1t3</title>
+  <meta name="description" content="Best free external cheat for rage:mp">
+  <meta property="og:title" content="opcode">
+  <meta property="og:description" content="External cheat for rage:mp">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aquabeary.com/store/">
+  <meta name="theme-color" content="#9ed1ff">f
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body data-page="profile">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <h1 class="sr">opcode</h1>
+  <main class="stage" id="stage">
+    <section class="shop" id="shop" data-warp="" data-view="choose" role="dialog" aria-labelledby="shop-title">
+      <header class="shop-head">
+        <h2 class="shop-title" id="shop-title">monolith</h2>
+        <p class="shop-tagline">Best free cs2 - rage:mp, cheat</p>
+      </header>
+
+      <div class="view" data-for="choose">
+        <div class="plans-row">
+          <div class="seg" id="shop-plans" role="radiogroup" aria-label="Plan">
+            <span class="seg-thumb" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="shop-price">
+          <strong id="shop-price"><span id="price-num"></span><small id="price-per"></small></strong>
+          <span class="shop-ltc" id="shop-approx"></span>
+        </div>
+       
+        </div>
+        <a class="shop-discord" href="https://discord.gg/X7QeME8gc" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"></path></svg><span>get in discord</span></a>
+      </div>
+
+      <div class="view" data-for="pay">
+        <div class="pay-block">
+          <div class="pay-top">
+            <p class="shop-label">amount to pay</p>
+            <span class="shop-fiat"><span id="shop-usd"></span><span id="shop-eur"></span></span>
+          </div>
+          <div class="pay-amt">
+            <span class="shop-amt" id="shop-amt"></span>
+            <button class="copy-btn" id="copy-amt" type="button">copy</button>
+          </div>
+        </div>
+        <div class="shop-addr">
+          <span class="addr-box"><code id="shop-addr"></code></span>
+          <button class="copy-btn" id="copy-addr" type="button">copy</button>
+        </div>
+        <p class="shop-status" id="shop-status"><span id="shop-status-text"></span><span class="shop-timer" id="shop-timer"></span></p>
+        <a class="shop-btn card-go" id="shop-card-go" href="#">continue to payment</a>
+        <button class="shop-btn ghost" id="shop-back" type="button">back</button>
+      </div>
+
+      <div class="view" data-for="key">
+        <p class="shop-label">your key</p>
+        <button class="shop-key" id="shop-key" type="button" title="Copy key"></button>
+        <p class="shop-sub" id="shop-key-exp"></p>
+        <p class="shop-redeem">to redeem/use your key join the discord!</p>
+        <a class="shop-discord" href="https://discord.gg/GZ5GZcrCbS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"></path></svg><span>discord</span></a>
+        <button class="shop-btn ghost" id="shop-done" type="button">done</button>
+      </div>
+
+      <p class="shop-err" id="shop-err" role="alert"></p>
+    </section>
+  </main>
+  <script src="scripts/field.js"></script>
+  <script src="scripts/shop.js"></script>
+
+  <!-- Custom cursor -->
+  <div id="custom-cursor" aria-hidden="true">
+    <svg viewBox="0 0 72 88" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <!-- Arrow shape clip path -->
+        <clipPath id="arrow-clip">
+          <!-- Standard arrow cursor shape: top-left tip, goes right&down, notch at bottom-left -->
+          <polygon points="2,2 2,74 20,56 34,86 44,82 30,52 56,52"/>
+        </clipPath>
+      </defs>
+
+      <!-- Image clipped to arrow shape -->
+      <image
+        id="cursor-img"
+        href="images/cursor.png"
+        x="2" y="2"
+        width="54" height="84"
+        clip-path="url(#arrow-clip)"
+        preserveAspectRatio="xMidYMid slice"
+      />
+
+      <!-- Arrow outline (stroke) -->
+      <polygon
+        points="2,2 2,74 20,56 34,86 44,82 30,52 56,52"
+        fill="none"
+        stroke="#111"
+        stroke-width="5"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      />
+      <!-- Arrow fill on top (semi-transparent so image shows through) -->
+      <polygon
+        points="2,2 2,74 20,56 34,86 44,82 30,52 56,52"
+        fill="none"
+        stroke="rgba(255,255,255,0.08)"
+        stroke-width="1"
+        stroke-linejoin="round"
+      />
+    </svg>
+  </div>
+
+  <script>
+  (function () {
+    var el = document.getElementById('custom-cursor');
+    var x = -200, y = -200;
+    var raf;
+
+    // Preload click sound
+    var clickAudio = new Audio('sounds/click.wav');
+    clickAudio.preload = 'auto';
+
+    function move(e) {
+      x = e.clientX;
+      y = e.clientY;
+      if (!raf) raf = requestAnimationFrame(render);
+    }
+
+    function render() {
+      raf = null;
+      el.style.transform = 'translate(' + (x - 2) + 'px,' + (y - 2) + 'px)';
+    }
+
+    function playClick() {
+      // Clone node so rapid clicks overlap properly
+      var snd = clickAudio.cloneNode();
+      snd.volume = 0.7;
+      snd.play().catch(function(){});
+    }
+
+    document.addEventListener('mousemove', move, { passive: true });
+    document.addEventListener('mousedown', function () {
+      el.classList.add('clicking');
+      playClick();
+    });
+    document.addEventListener('mouseup',   function () { el.classList.remove('clicking'); });
+    document.addEventListener('mouseleave', function () { el.style.opacity = '0'; });
+    document.addEventListener('mouseenter', function () { el.style.opacity = '1'; });
+  })();
+  </script>
+
+</body></html>
